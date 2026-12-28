@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>ps2_driver</name>
+  <version>1.0.0</version>
+  <description>
+    ROS1 Melodic driver for PS2 controllers on NVIDIA Jetson Nano (Ubuntu 18.04).
+    Provides hardware abstraction, packet parsing, analog calibration, connection management,
+    and publishes sensor_msgs/Joy on /joy and connection status on /ps2/status.
+  </description>
+  <maintainer email="danhuy@example.com">danhuy</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>roscpp</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+
+  <test_depend>rosunit</test_depend>
+
+  <export>
+  </export>
+</package>

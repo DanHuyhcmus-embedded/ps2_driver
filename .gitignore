@@ -1,0 +1,10 @@
+build/
+devel/
+install/
+logs/
+*.o
+*.a
+*.so
+*.user
+.vscode/
+.DS_Store

@@ -1,0 +1,9 @@
+<launch>
+  <arg name="config_file" default="$(find ps2_driver)/config/ps2_driver.yaml" />
+  <arg name="device_path" default="/dev/input/js0" />
+
+  <node pkg="ps2_driver" type="ps2_node" name="ps2_node" output="screen" respawn="false">
+    <rosparam command="load" file="$(arg config_file)" />
+    <param name="hardware/device_path" value="$(arg device_path)" />
+  </node>
+</launch>
